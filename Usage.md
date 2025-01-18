@@ -12,20 +12,20 @@ await client.login()
 
 #### After successful authentication, make use of the given functions:
 
-#### Get devices connected to account & list names
+#### Get devices
 ```python
 devices = await GroheDevice.get_devices(client)
 for device in devices:
     print(device.name)
 ```
 
-#### Get raw dashboard data as dict
+#### Get raw dashboard data
 ```python
 dashboard  = await client.get_dashboard()
 print(dashboard)
 ```
 
-#### Other general appliance functions are:
+#### Other general appliance functions
 ```python
 details = await client.get_appliance_details(device.location_id, device.room_id, device.appliance_id)
 
