@@ -1,5 +1,3 @@
-## Example Usage
-
 ```python
 from grohe import GroheClient, GroheDevice
 import asyncio
